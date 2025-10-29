@@ -278,7 +278,7 @@ export default function AdminProductsPage() {
               <div className="p-4">
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">{product.name}</h3>
                 <p className="text-sm text-gray-600 mb-2">{product.category.name}</p>
-                <p className="text-xl font-bold text-gray-900 mb-4">${product.price.toFixed(2)}</p>
+                <p className="text-xl font-bold text-gray-900 mb-4">PKR {(product.price * 100).toLocaleString()}</p>
                 <div className="flex space-x-2">
                   <button className="flex-1 bg-blue-600 text-white px-3 py-2 rounded-md hover:bg-blue-700 transition-colors text-sm">
                     Edit

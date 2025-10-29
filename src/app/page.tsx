@@ -6,34 +6,66 @@ export default function Home() {
     {
       id: 1,
       name: "Vintage Denim Jacket",
-      price: "$45",
-      originalPrice: "$120",
-      image: "/placeholder-shirt.jpg",
+      price: "PKR 1,500",
+      originalPrice: "PKR 12,000",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0001.jpg",
       category: "Jackets"
     },
     {
       id: 2,
       name: "Designer T-Shirt",
-      price: "$25",
-      originalPrice: "$60",
-      image: "/placeholder-shirt.jpg",
+      price: "PKR 1,500",
+      originalPrice: "PKR 6,000",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0002.jpg",
       category: "T-Shirts"
     },
     {
       id: 3,
       name: "Leather Boots",
-      price: "$80",
-      originalPrice: "$200",
-      image: "/placeholder-shirt.jpg",
+      price: "PKR 1,500",
+      originalPrice: "PKR 20,000",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0003.jpg",
       category: "Shoes"
     },
     {
       id: 4,
       name: "Wool Sweater",
-      price: "$35",
-      originalPrice: "$90",
-      image: "/placeholder-shirt.jpg",
+      price: "PKR 1,500",
+      originalPrice: "PKR 9,000",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0004.jpg",
       category: "Sweaters"
+    },
+    {
+      id: 5,
+      name: "Classic Leather Belt",
+      price: "PKR 1,500",
+      originalPrice: "PKR 4,500",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0005.jpg",
+      category: "Accessories"
+    },
+    {
+      id: 6,
+      name: "Vintage Sunglasses",
+      price: "PKR 1,500",
+      originalPrice: "PKR 5,500",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0006.jpg",
+      category: "Accessories"
+    },
+    {
+      id: 7,
+      name: "Cotton Hoodie",
+      price: "PKR 1,500",
+      originalPrice: "PKR 8,000",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0007.jpg",
+      category: "Hoodies"
+    },
+    {
+      id: 8,
+      name: "Slim Fit Jeans",
+      price: "PKR 1,500",
+      originalPrice: "PKR 10,500",
+      image: "/assets/Sydneyrages/IMG-20251009-WA0008.jpg",
+      category: "Jeans"
     }
   ];
 
